@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HITEC University Taxila - Official Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* Main Header - Navy Blue Gradient */
+        .main-header {
+            background: linear-gradient(135deg, #0a1929, #1a2f4a);
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid #4a90e2;
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .university-name h1 {
+            font-size: 32px;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+            color: white;
+        }
+
+        .university-name p {
+            font-size: 14px;
+            color: #90caf9;
+            font-style: italic;
+        }
+
+        .quick-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .quick-link-btn {
+            background-color: #1e4a6d;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .quick-link-btn:hover {
+            background-color: #2a5f8a;
+            transform: translateY(-2px);
+        }
+
+        /* Navigation Menu - Navy */
+        nav {
+            background-color: #1a2f4a;
+            padding: 0 50px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            position: relative;
+        }
+
+        .nav-menu li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-menu li a:hover {
+            background-color: #1e4a6d;
+        }
+
+        .nav-menu li:hover .dropdown {
+            display: block;
+        }
+
+        .dropdown {
+            display: none;
+            position: absolute;
+            background-color: #1a2f4a;
+            min-width: 200px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+
+        .dropdown a {
+            padding: 12px 16px;
+        }
+
+        /* Hero Slider - with HITEC Uni image */
+        .hero-slider {
+            height: 600px;
+            background: linear-gradient(rgba(10,25,41,0.6), rgba(26,47,74,0.6)), url('images/hitec uni.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h2 {
+            font-size: 56px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-content p {
+            font-size: 22px;
+            margin-bottom: 30px;
+            color: rgba(255,255,255,0.9);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 16px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            font-size: 16px;
+        }
+
+        .btn-primary {
+            background-color: #1e4a6d;
+            color: white;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-primary:hover {
+            background-color: #2a5f8a;
+            transform: scale(1.05);
+        }
+
+        .btn-secondary:hover {
+            background-color: white;
+            color: #0a1929;
+        }
+
+        /* Quick Stats */
+        .stats-section {
+            display: flex;
+            justify-content: space-around;
+            padding: 50px;
+            background-color: white;
+            margin-top: -50px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            z-index: 10;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 40px;
+            font-weight: bold;
+            color: #1e4a6d;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 16px;
+        }
+
+        /* Programs Section */
+        .section-title {
+            text-align: center;
+            padding: 50px 0 30px;
+            font-size: 36px;
+            color: #0a1929;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: #1e4a6d;
+            margin: 15px auto;
+        }
+
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 0 50px 50px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .program-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .program-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .program-image {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .program-tag {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #1e4a6d;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .program-content {
+            padding: 20px;
+        }
+
+        .program-content h3 {
+            color: #0a1929;
+            margin-bottom: 10px;
+        }
+
+        .program-content p {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .program-features {
+            list-style: none;
+            margin-bottom: 15px;
+        }
+
+        .program-features li {
+            margin-bottom: 5px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .program-features li::before {
+            content: '✓';
+            color: #1e4a6d;
+            margin-right: 8px;
+            font-weight: bold;
+        }
+
+        .program-link {
+            color: #1e4a6d;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .program-link:hover {
+            color: #0a1929;
+            transform: translateX(5px);
+        }
+
+        /* About Section */
+        .about-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            padding: 50px;
+            background-color: #f9f9f9;
+        }
+
+        .about-content h2 {
+            color: #0a1929;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .feature-icon {
+            width: 40px;
+            height: 40px;
+            background-color: #1e4a6d;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        /* News & Events */
+        .news-events {
+            padding: 50px;
+            background-color: white;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .news-card {
+            display: flex;
+            gap: 20px;
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .news-date {
+            background-color: #0a1929;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            min-width: 80px;
+        }
+
+        .news-date .day {
+            font-size: 24px;
+            font-weight: bold;
+            display: block;
+        }
+
+        .news-date .month {
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        .news-content {
+            padding: 15px;
+        }
+
+        .news-content h4 {
+            color: #0a1929;
+            margin-bottom: 5px;
+        }
+
+        .news-content p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .events-list {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .event-item {
+            padding: 15px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .event-item:last-child {
+            border-bottom: none;
+        }
+
+        .event-time {
+            color: #1e4a6d;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        /* Faculty Section */
+        .faculty-section {
+            padding: 50px;
+            background-color: #f4f4f4;
+        }
+
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .faculty-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .faculty-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .faculty-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 30px auto 15px;
+            overflow: hidden;
+            border: 3px solid #1e4a6d;
+        }
+
+        .faculty-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .faculty-card h3 {
+            color: #0a1929;
+            margin-bottom: 5px;
+        }
+
+        .faculty-card p {
+            color: #1e4a6d;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .faculty-card .department {
+            color: #666;
+            font-size: 14px;
+            padding: 0 20px 20px;
+        }
+
+        /* Campus Life */
+        .campus-gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            padding: 50px;
+        }
+
+        .gallery-item {
+            height: 200px;
+            background-color: #0a1929;
+            border-radius: 5px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(10,25,41,0.9));
+            color: white;
+            padding: 15px;
+            transform: translateY(100%);
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 50px;
+            background-color: #0a1929;
+            color: white;
+        }
+
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .testimonial-text {
+            font-size: 18px;
+            line-height: 1.8;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .author-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2px solid #1e4a6d;
+        }
+
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            margin-bottom: 5px;
+        }
+
+        .author-info p {
+            color: #90caf9;
+            font-size: 14px;
+        }
+
+        /* Admission Info - Navy theme */
+        .admission-section {
+            padding: 50px;
+            background: linear-gradient(135deg, #0a1929, #1a2f4a);
+            color: white;
+            text-align: center;
+        }
+
+        .admission-section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .admission-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .admission-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .admission-btn {
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .admission-btn-primary {
+            background-color: white;
+            color: #0a1929;
+        }
+
+        .admission-btn-secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .admission-btn-primary:hover {
+            background-color: #f0f0f0;
+            transform: scale(1.05);
+        }
+
+        .admission-btn-secondary:hover {
+            background-color: white;
+            color: #0a1929;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0a1929;
+            color: white;
+            padding: 50px 50px 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h3 {
+            color: #90caf9;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: #90caf9;
+            padding-left: 5px;
+        }
+
+        .contact-info-footer {
+            color: #ccc;
+            line-height: 1.8;
+        }
+
+        .map-container {
+            margin: 20px 0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .newsletter-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .newsletter-input {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .newsletter-btn {
+            padding: 10px;
+            background-color: #1e4a6d;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .newsletter-btn:hover {
+            background-color: #2a5f8a;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #1a2f4a;
+            color: #888;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .stats-section {
+                flex-wrap: wrap;
+                gap: 30px;
+            }
+            
+            .about-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .main-header {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+            
+            .nav-menu {
+                flex-direction: column;
+            }
+            
+            .hero-content h2 {
+                font-size: 32px;
+            }
+            
+            .programs-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .campus-gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Header with Logo -->
+    <header class="main-header">
+        <div class="logo-area">
+            <div class="logo">
+                <img src="./images/HITEC-UNIVERSITY logo.png" alt="HITEC Logo">
+            </div>
+            <div class="university-name">
+                <h1>HITEC UNIVERSITY</h1>
+                <p>Heavy Industries Taxila Education City</p>
+                <p>⭐ HEC Recognized | ISO 9001:2015 Certified</p>
+            </div>
+        </div>
+        <div class="quick-links">
+            <a href="#" class="quick-link-btn">Apply Now</a>
+            <a href="#" class="quick-link-btn">Student Portal</a>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About ▼</a>
+                <div class="dropdown">
+                    <a href="#">Introduction</a>
+                    <a href="#">Vision & Mission</a>
+                    <a href="#">Leadership</a>
+                    <a href="#">Accreditations</a>
+                </div>
+            </li>
+            <li><a href="#">Academics ▼</a>
+                <div class="dropdown">
+                    <a href="#">Undergraduate Programs</a>
+                    <a href="#">Graduate Programs</a>
+                    <a href="#">PhD Programs</a>
+                    <a href="#">Departments</a>
+                </div>
+            </li>
+            <li><a href="#">Admissions ▼</a>
+                <div class="dropdown">
+                    <a href="#">How to Apply</a>
+                    <a href="#">Fee Structure</a>
+                    <a href="#">Scholarships</a>
+                    <a href="#">Entry Test</a>
+                </div>
+            </li>
+            <li><a href="#">Research</a></li>
+            <li><a href="#">Faculty</a></li>
+            <li><a href="#">Campus Life</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section with HITEC Uni Image -->
+    <section class="hero-slider">
+        <div class="hero-content">
+            <h2>Shaping Tomorrow's Leaders</h2>
+            <p>Quality Education Since 1992 | 5000+ Alumni Worldwide</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-primary">Explore Programs</a>
+                <a href="#" class="btn btn-secondary">Virtual Tour</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <div class="stats-section">
+        <div class="stat-item">
+            <div class="stat-number">30+</div>
+            <div class="stat-label">Academic Programs</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">200+</div>
+            <div class="stat-label">PhD Faculty</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">5000+</div>
+            <div class="stat-label">Current Students</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">95%</div>
+            <div class="stat-label">Graduate Employment</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">30+</div>
+            <div class="stat-label">Years of Excellence</div>
+        </div>
+    </div>
+
+    <!-- Programs Section -->
+    <h2 class="section-title">Our Academic Programs</h2>
+    <div class="programs-grid">
+        <div class="program-card">
+            <div class="program-image" style="background-image: linear-gradient(rgba(10,25,41,0.8), rgba(26,47,74,0.8)), url('images/CS.jpg')">
+                <span class="program-tag">Top Ranked</span>
+            </div>
+            <div class="program-content">
+                <h3>Computer Science</h3>
+                <p>BS | MS | PhD</p>
+                <ul class="program-features">
+                    <li>Artificial Intelligence Specialization</li>
+                    <li>Data Science Track</li>
+                    <li>Industry Projects</li>
+                    <li>International Collaborations</li>
+                </ul>
+                <a href="#" class="program-link">Learn More →</a>
+            </div>
+        </div>
+
+        <div class="program-card">
+            <div class="program-image" style="background-image: linear-gradient(rgba(10,25,41,0.8), rgba(26,47,74,0.8)), url('images/EE.jpg')">
+                <span class="program-tag">Accredited</span>
+            </div>
+            <div class="program-content">
+                <h3>Electrical Engineering</h3>
+                <p>BSc | MSc | PhD</p>
+                <ul class="program-features">
+                    <li>Power Systems</li>
+                    <li>Electronics</li>
+                    <li>Telecommunications</li>
+                    <li>Control Systems</li>
+                </ul>
+                <a href="#" class="program-link">Learn More →</a>
+            </div>
+        </div>
+
+        <div class="program-card">
+            <div class="program-image" style="background-image: linear-gradient(rgba(10,25,41,0.8), rgba(26,47,74,0.8)), url('images/bba.jpg')">
+                <span class="program-tag">Popular</span>
+            </div>
+            <div class="program-content">
+                <h3>Business Administration</h3>
+                <p>BBA | MBA | Executive MBA</p>
+                <ul class="program-features">
+                    <li>Finance</li>
+                    <li>Marketing</li>
+                    <li>Human Resources</li>
+                    <li>Supply Chain</li>
+                </ul>
+                <a href="#" class="program-link">Learn More →</a>
+            </div>
+        </div>
+
+        <div class="program-card">
+            <div class="program-image" style="background-image: linear-gradient(rgba(10,25,41,0.8), rgba(26,47,74,0.8)), url('images/me.jpg')">
+                <span class="program-tag">New</span>
+            </div>
+            <div class="program-content">
+                <h3>Mechanical Engineering</h3>
+                <p>BSc | MSc | PhD</p>
+                <ul class="program-features">
+                    <li>Thermodynamics</li>
+                    <li>Fluid Mechanics</li>
+                    <li>Robotics</li>
+                    <li>CAD/CAM</li>
+                </ul>
+                <a href="#" class="program-link">Learn More →</a>
+            </div>
+        </div>
+
+        <div class="program-card">
+            <div class="program-image" style="background-image: linear-gradient(rgba(10,25,41,0.8), rgba(26,47,74,0.8)), url('images/ds.jpg')">
+                <span class="program-tag">Demanding</span>
+            </div>
+            <div class="program-content">
+                <h3>Data Science</h3>
+                <p>BS | MS</p>
+                <ul class="program-features">
+                    <li>Big Data Analytics</li>
+                    <li>Machine Learning</li>
+                    <li>Data Visualization</li>
+                    <li>Cloud Computing</li>
+                </ul>
+                <a href="#" class="program-link">Learn More →</a>
+            </div>
+        </div>
+
+        <div class="program-card">
+            <div class="program-image" style="background-image: linear-gradient(rgba(10,25,41,0.8), rgba(26,47,74,0.8)), url('images/civil.jpg')">
+                <span class="program-tag">Emerging</span>
+            </div>
+            <div class="program-content">
+                <h3>Civil Engineering</h3>
+                <p>BSc | MSc</p>
+                <ul class="program-features">
+                    <li>Structural Engineering</li>
+                    <li>Transportation</li>
+                    <li>Geotechnical</li>
+                    <li>Environmental</li>
+                </ul>
+                <a href="#" class="program-link">Learn More →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-content">
+            <h2>Welcome to HITEC University</h2>
+            <p>Established in 1992, HITEC University has been at the forefront of higher education in Pakistan. Located in the historic city of Taxila, we combine academic excellence with practical skills to produce industry-ready professionals.</p>
+            <p>Our state-of-the-art campus, experienced faculty, and industry partnerships ensure that our students receive the best education possible. We are committed to research, innovation, and community development.</p>
+            
+            <div class="about-features">
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <span>HEC Recognized</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <span>ISO Certified</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <span>Industry Links</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <span>Research Centers</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <span>Scholarships</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <span>Hostel Facility</span>
+                </div>
+            </div>
+        </div>
+        <div class="about-image">
+            <img src="images/hitec uni.jpg" alt="HITEC Campus">
+        </div>
+    </section>
+
+    <!-- News & Events -->
+    <section class="news-events">
+        <h2 class="section-title">News & Events</h2>
+        <div class="news-grid">
+            <div class="news-list">
+                <div class="news-card">
+                    <div class="news-date">
+                        <span class="day">15</span>
+                        <span class="month">MAR</span>
+                    </div>
+                    <div class="news-content">
+                        <h4>International Conference on AI 2024</h4>
+                        <p>HITEC University hosts leading AI researchers from around the world. Register now for the 3-day conference.</p>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-date">
+                        <span class="day">10</span>
+                        <span class="month">MAR</span>
+                    </div>
+                    <div class="news-content">
+                        <h4>Industry-Academia Connect</h4>
+                        <p>Leading tech companies visit campus for recruitment and collaboration opportunities.</p>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-date">
+                        <span class="day">05</span>
+                        <span class="month">MAR</span>
+                    </div>
+                    <div class="news-content">
+                        <h4>Research Grant Awarded</h4>
+                        <p>HITEC faculty receives PKR 10 million research grant from HEC for renewable energy project.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="events-list">
+                <h3 style="color: #0a1929; margin-bottom: 20px;">Upcoming Events</h3>
+                
+                <div class="event-item">
+                    <div class="event-time">📅 March 20, 2024 | 10:00 AM</div>
+                    <h4>Alumni Meetup 2024</h4>
+                    <p>Main Auditorium</p>
+                </div>
+
+                <div class="event-item">
+                    <div class="event-time">📅 March 25, 2024 | 2:00 PM</div>
+                    <h4>Career Counseling Session</h4>
+                    <p>CS Department</p>
+                </div>
+
+                <div class="event-item">
+                    <div class="event-time">📅 April 01, 2024 | 9:00 AM</div>
+                    <h4>Spring Admission Test</h4>
+                    <p>All Departments</p>
+                </div>
+
+                <div class="event-item">
+                    <div class="event-time">📅 April 10, 2024 | 11:00 AM</div>
+                    <h4>Tech Symposium 2024</h4>
+                    <p>Engineering Block</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section class="faculty-section">
+        <h2 class="section-title">Our Distinguished Faculty</h2>
+        <div class="faculty-grid">
+            <div class="faculty-card">
+                <div class="faculty-image">
+                    <img src="./images/Prof.Dr.Ahmed Khan.jpg" alt="Prof. Ahmed Khan">
+                </div>
+                <h3>Prof. Dr. Ahmed Khan</h3>
+                <p>Vice Chancellor</p>
+                <div class="department">PhD (MIT), 30+ years experience</div>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-image">
+                    <img src="./images/Dr.Fatima Hassan.jpg" alt="Dr. Fatima Hassan">
+                </div>
+                <h3>Dr. Fatima Hassan</h3>
+                <p>Dean CS</p>
+                <div class="department">PhD Computer Science, Oxford</div>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-image">
+                    <img src="./images/Prof.Dr.Ali Raza.jpg" alt="Prof. Ali Raza">
+                </div>
+                <h3>Prof. Dr. Ali Raza</h3>
+                <p>Dean Engineering</p>
+                <div class="department">PhD Electrical Eng., Stanford</div>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-image">
+                    <img src="./images/Dr.Saima Malik.jpg" alt="Dr. Saima Malik">
+                </div>
+                <h3>Dr. Saima Malik</h3>
+                <p>Professor</p>
+                <div class="department">PhD Mathematics, Cambridge</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus Life Gallery -->
+    <h2 class="section-title">Campus Life</h2>
+    <div class="campus-gallery">
+        <div class="gallery-item">
+            <img src="images/library.jpg" alt="Library">
+            <div class="gallery-overlay">
+                <h4>Central Library</h4>
+                <p>50,000+ books, digital resources</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/LAB.jpg" alt="Lab">
+            <div class="gallery-overlay">
+                <h4>Computer Labs</h4>
+                <p>Latest equipment, 24/7 access</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/Sports.jpg" alt="Sports">
+            <div class="gallery-overlay">
+                <h4>Sports Complex</h4>
+                <p>Cricket, football, gymnasium</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/Auditorium.jpg" alt="Auditorium">
+            <div class="gallery-overlay">
+                <h4>Main Auditorium</h4>
+                <p>1000+ capacity, seminars</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/Cafeteria.jpg" alt="Cafeteria">
+            <div class="gallery-overlay">
+                <h4>Student Cafeteria</h4>
+                <p>Healthy, affordable meals</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/Hostel.jpg" alt="Hostel">
+            <div class="gallery-overlay">
+                <h4>Boys & Girls Hostels</h4>
+                <p>Separate accommodations</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/Mosque.jpg" alt="Mosque">
+            <div class="gallery-overlay">
+                <h4>Campus Mosque</h4>
+                <p>Prayer facilities</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/Ground.jpg" alt="Ground">
+            <div class="gallery-overlay">
+                <h4>Sports Ground</h4>
+                <p>Cricket, football, athletics</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <h2 class="section-title" style="color: white;">What Our Students Say</h2>
+        <div class="testimonial-slider">
+            <div class="testimonial-text">
+                "HITEC University provided me with the perfect platform to launch my career. The faculty's guidance and industry exposure helped me secure a position at a top tech company even before graduation."
+            </div>
+            <div class="testimonial-author">
+                <div class="author-image">
+                    <img src="./images/Prof.Dr.Ali Raza.jpg" alt="Ali Raza">
+                </div>
+                <div class="author-info">
+                    <h4>Ali Raza</h4>
+                    <p>BS Computer Science, Batch 2023</p>
+                    <p>Software Engineer @ Microsoft</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Section -->
+    <section class="admission-section">
+        <h2>Admissions Open 2024</h2>
+        <p>Apply now for Fall 2024 admissions. Scholarships available for meritorious students.</p>
+        <div class="admission-buttons">
+            <a href="#" class="admission-btn admission-btn-primary">Apply Online</a>
+            <a href="#" class="admission-btn admission-btn-secondary">Download Brochure</a>
+            <a href="#" class="admission-btn admission-btn-secondary">Fee Structure</a>
+        </div>
+    </section>
+
+    <!-- Footer with Map -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>About HITEC</h3>
+                <ul>
+                    <li><a href="#">Introduction</a></li>
+                    <li><a href="#">Vision & Mission</a></li>
+                    <li><a href="#">Chancellor's Message</a></li>
+                    <li><a href="#">VC's Message</a></li>
+                    <li><a href="#">Governing Body</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Academics</h3>
+                <ul>
+                    <li><a href="#">Undergraduate Programs</a></li>
+                    <li><a href="#">Graduate Programs</a></li>
+                    <li><a href="#">PhD Programs</a></li>
+                    <li><a href="#">Departments</a></li>
+                    <li><a href="#">Academic Calendar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Admissions</h3>
+                <ul>
+                    <li><a href="#">How to Apply</a></li>
+                    <li><a href="#">Admission Criteria</a></li>
+                    <li><a href="#">Fee Structure</a></li>
+                    <li><a href="#">Scholarships</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <div class="contact-info-footer">
+                    <p>📍 HITEC University, Taxila Cantt, Pakistan</p>
+                    <p>📞 +92 51 9012345</p>
+                    <p>📞 +92 51 9012346</p>
+                    <p>✉️ info@hitec.edu.pk</p>
+                </div>
+                
+                <!-- Google Map Integration -->
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3349.605943739381!2d72.8229719!3d33.7124986!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfa27d2a7c2e4f%3A0x8c3fa15ca1b4b9d!2sHITEC%20University!5e0!3m2!1sen!2s!4v1710000000000!5m2!1sen!2s" width="100%" height="200" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                
+                <h3 style="margin-top: 20px;">Newsletter</h3>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 1992-2024 HITEC University. All Rights Reserved.</p>
+            <p style="margin-top: 10px;">Designed & Developed by HITEC IT Department | Last Updated: March 2024</p>
+        </div>
+    </footer>
+</body>
+</html>

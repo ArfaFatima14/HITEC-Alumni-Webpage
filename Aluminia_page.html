@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HITEC Alumni Association - Professional Network</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        
+        /* Smooth scrolling sections */
+        section {
+            scroll-margin-top: 80px;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0;">
+
+    <!-- Navigation Bar - Sticky with blur effect -->
+    <nav style="position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03); border-bottom: 1px solid rgba(203, 213, 225, 0.3); padding: 16px 40px;">
+        <div style="max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
+            <!-- Logo Area -->
+            <div style="display: flex; align-items: center; gap: 12px;">
+<img src="./images/HITEC-UNIVERSITY logo.png" alt="HITEC Logo" style="height: 50px; width: auto;">                <div>
+                    <span style="font-size: 20px; font-weight: 600; color: #0f172a; letter-spacing: -0.5px;">HITEC Alumni</span>
+                    <span style="display: block; font-size: 12px; color: #64748b; font-weight: 400;">Est. 1992</span>
+                </div>
+            </div>
+            
+            <!-- Navigation Links -->
+            <div style="display: flex; gap: 40px;">
+                <a href="#home" style="text-decoration: none; color: #334155; font-weight: 500; font-size: 15px; padding: 8px 0; border-bottom: 2px solid transparent; transition: all 0.2s;">Home</a>
+                <a href="#about" style="text-decoration: none; color: #334155; font-weight: 500; font-size: 15px; padding: 8px 0; border-bottom: 2px solid transparent; transition: all 0.2s;">About</a>
+                <a href="#alumni" style="text-decoration: none; color: #334155; font-weight: 500; font-size: 15px; padding: 8px 0; border-bottom: 2px solid transparent; transition: all 0.2s;">Alumni</a>
+                <a href="#gallery" style="text-decoration: none; color: #334155; font-weight: 500; font-size: 15px; padding: 8px 0; border-bottom: 2px solid transparent; transition: all 0.2s;">Gallery</a>
+                <a href="#events" style="text-decoration: none; color: #334155; font-weight: 500; font-size: 15px; padding: 8px 0; border-bottom: 2px solid transparent; transition: all 0.2s;">Events</a>
+            </div>
+            
+            <!-- Join Button -->
+            <a href="#" style="background: #0f172a; color: white; padding: 10px 24px; border-radius: 50px; text-decoration: none; font-weight: 500; font-size: 14px; letter-spacing: 0.3px; box-shadow: 0 4px 10px rgba(15, 23, 42, 0.1); transition: all 0.2s;">Join Network →</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section id="home" style="position: relative; height: 600px; overflow: hidden;">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('./images/huni.jpg'); background-size: cover; background-position: center;"></div>
+        
+        <!-- Hero Content -->
+        <div style="position: relative; z-index: 2; height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; color: white; max-width: 900px; margin: 0 auto; padding: 0 20px;">
+            <div>
+                <h1 style="font-size: 56px; font-weight: 700; letter-spacing: -1px; margin-bottom: 20px; line-height: 1.2;">HITEC Alumni Association</h1>
+                <p style="font-size: 20px; color: rgba(255,255,255,0.9); margin-bottom: 30px; font-weight: 300;">Connecting 5000+ graduates worldwide • Building a stronger professional network</p>
+                <div style="display: flex; gap: 16px; justify-content: center;">
+                    <a href="#" style="background: white; color: #0f172a; padding: 16px 32px; border-radius: 50px; text-decoration: none; font-weight: 600; font-size: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1);">Register as Alumni</a>
+                    <a href="#" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(5px); color: white; padding: 16px 32px; border-radius: 50px; text-decoration: none; font-weight: 600; font-size: 16px; border: 1px solid rgba(255,255,255,0.2);">Watch Video</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div style="position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); z-index: 3; animation: bounce 2s infinite;">
+            <a href="#about" style="color: white; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                <span style="font-size: 14px; opacity: 0.8;">Scroll Down</span>
+                <span style="font-size: 24px;">↓</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Quick Stats Section -->
+    <div style="max-width: 1200px; margin: -50px auto 60px; padding: 30px 40px; background: white; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.02); border: 1px solid #e2e8f0; position: relative; z-index: 10; display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px;">
+        <div style="text-align: center;">
+            <div style="font-size: 36px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">5,000+</div>
+            <div style="color: #64748b; font-size: 15px; font-weight: 500;">Registered Alumni</div>
+        </div>
+        <div style="text-align: center;">
+            <div style="font-size: 36px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">45+</div>
+            <div style="color: #64748b; font-size: 15px; font-weight: 500;">Countries</div>
+        </div>
+        <div style="text-align: center;">
+            <div style="font-size: 36px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">200+</div>
+            <div style="color: #64748b; font-size: 15px; font-weight: 500;">Industry Partners</div>
+        </div>
+        <div style="text-align: center;">
+            <div style="font-size: 36px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">₹15M+</div>
+            <div style="color: #64748b; font-size: 15px; font-weight: 500;">Scholarship Fund</div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" style="max-width: 1200px; margin: 0 auto 80px; padding: 0 20px;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+            <!-- Left Column - Text -->
+            <div>
+                <span style="background: #f1f5f9; color: #334155; padding: 6px 14px; border-radius: 50px; font-size: 13px; font-weight: 600; letter-spacing: 0.5px;">ABOUT THE ASSOCIATION</span>
+                <h2 style="font-size: 40px; font-weight: 700; color: #0f172a; margin: 20px 0; line-height: 1.2;">A Global Network of Excellence</h2>
+                <p style="color: #475569; margin-bottom: 20px; font-size: 17px; line-height: 1.8;">The HITEC Alumni Association brings together graduates from all disciplines, creating a powerful network that spans across industries and continents. Our mission is to foster lifelong connections between alumni and their alma mater.</p>
+                
+                <!-- Lists with formatting -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 30px 0;">
+                    <!-- Unordered List -->
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                            <span style="width: 20px; height: 20px; background: #f1f5f9; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #334155; font-size: 12px;">✓</span>
+                            <span style="color: #334155; font-weight: 500;">40+ Chapters Worldwide</span>
+                        </li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                            <span style="width: 20px; height: 20px; background: #f1f5f9; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #334155; font-size: 12px;">✓</span>
+                            <span style="color: #334155; font-weight: 500;">Quarterly Networking Events</span>
+                        </li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                            <span style="width: 20px; height: 20px; background: #f1f5f9; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #334155; font-size: 12px;">✓</span>
+                            <span style="color: #334155; font-weight: 500;">Mentorship Program</span>
+                        </li>
+                    </ul>
+                    
+                    <!-- Ordered List -->
+                    <ol style="list-style: none; padding: 0; counter-reset: item;">
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px; counter-increment: item;">
+                            <span style="width: 20px; height: 20px; background: #0f172a; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: white; font-size: 11px;">1</span>
+                            <span style="color: #334155; font-weight: 500;">Career Development</span>
+                        </li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px; counter-increment: item;">
+                            <span style="width: 20px; height: 20px; background: #0f172a; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: white; font-size: 11px;">2</span>
+                            <span style="color: #334155; font-weight: 500;">Industry Connect</span>
+                        </li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px; counter-increment: item;">
+                            <span style="width: 20px; height: 20px; background: #0f172a; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: white; font-size: 11px;">3</span>
+                            <span style="color: #334155; font-weight: 500;">Lifelong Learning</span>
+                        </li>
+                    </ol>
+                </div>
+                
+                <!-- Text Formatting Examples -->
+                <p style="color: #64748b; font-size: 15px; font-style: italic; border-left: 3px solid #cbd5e1; padding-left: 20px; margin-top: 20px;">
+                    "The <span style="font-weight: 700; color: #0f172a;">HITEC alumni network</span> opened doors I never knew existed. Truly <span style="text-decoration: underline;">invaluable connections</span> for life."
+                </p>
+            </div>
+            
+            <!-- Right Column - Image -->
+            <div style="border-radius: 20px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.05);">
+                <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Alumni gathering" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Alumni Section -->
+    <section id="alumni" style="background: white; padding: 80px 20px; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 50px;">
+                <span style="background: #f1f5f9; color: #334155; padding: 6px 14px; border-radius: 50px; font-size: 13px; font-weight: 600;">OUR DISTINGUISHED ALUMNI</span>
+                <h2 style="font-size: 40px; font-weight: 700; color: #0f172a; margin: 15px 0;">Leaders Across Industries</h2>
+                <p style="color: #64748b; max-width: 600px; margin: 0 auto;">From tech innovators to business leaders, our alumni are making their mark globally.</p>
+            </div>
+            
+            <!-- Alumni Grid -->
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px;">
+                <!-- Alumni Card 1 -->
+                <div style="background: #f8fafc; border-radius: 16px; padding: 30px 20px; text-align: center; border: 1px solid #e2e8f0; transition: all 0.3s;">
+                    <div style="width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px; overflow: hidden; border: 3px solid white; box-shadow: 0 10px 20px rgba(0,0,0,0.02);">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Alumni" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3 style="color: #0f172a; font-size: 20px; font-weight: 600; margin-bottom: 5px;">Ahmed Raza</h3>
+                    <p style="color: #475569; font-size: 14px; font-weight: 500;">CTO @ TechSolutions</p>
+                    <p style="color: #94a3b8; font-size: 13px; margin: 10px 0;">Computer Science '08</p>
+                    <div style="display: flex; justify-content: center; gap: 12px; margin-top: 15px;">
+                        <span style="color: #64748b; font-size: 18px;">in</span>
+                        <span style="color: #64748b; font-size: 18px;">f</span>
+                        <span style="color: #64748b; font-size: 18px;">tw</span>
+                    </div>
+                </div>
+                
+                <!-- Alumni Card 2 -->
+                <div style="background: #f8fafc; border-radius: 16px; padding: 30px 20px; text-align: center; border: 1px solid #e2e8f0;">
+                    <div style="width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px; overflow: hidden; border: 3px solid white; box-shadow: 0 10px 20px rgba(0,0,0,0.02);">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Alumni" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3 style="color: #0f172a; font-size: 20px; font-weight: 600; margin-bottom: 5px;">Dr. Fatima Khan</h3>
+                    <p style="color: #475569; font-size: 14px; font-weight: 500;">Research Director</p>
+                    <p style="color: #94a3b8; font-size: 13px; margin: 10px 0;">PhD Electrical '12</p>
+                    <div style="display: flex; justify-content: center; gap: 12px; margin-top: 15px;">
+                        <span style="color: #64748b; font-size: 18px;">in</span>
+                        <span style="color: #64748b; font-size: 18px;">f</span>
+                        <span style="color: #64748b; font-size: 18px;">tw</span>
+                    </div>
+                </div>
+                
+                <!-- Alumni Card 3 -->
+                <div style="background: #f8fafc; border-radius: 16px; padding: 30px 20px; text-align: center; border: 1px solid #e2e8f0;">
+                    <div style="width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px; overflow: hidden; border: 3px solid white; box-shadow: 0 10px 20px rgba(0,0,0,0.02);">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Alumni" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3 style="color: #0f172a; font-size: 20px; font-weight: 600; margin-bottom: 5px;">Omar Farooq</h3>
+                    <p style="color: #475569; font-size: 14px; font-weight: 500;">VP Engineering</p>
+                    <p style="color: #94a3b8; font-size: 13px; margin: 10px 0;">Mech Eng '10</p>
+                    <div style="display: flex; justify-content: center; gap: 12px; margin-top: 15px;">
+                        <span style="color: #64748b; font-size: 18px;">in</span>
+                        <span style="color: #64748b; font-size: 18px;">f</span>
+                        <span style="color: #64748b; font-size: 18px;">tw</span>
+                    </div>
+                </div>
+                
+                <!-- Alumni Card 4 -->
+                <div style="background: #f8fafc; border-radius: 16px; padding: 30px 20px; text-align: center; border: 1px solid #e2e8f0;">
+                    <div style="width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px; overflow: hidden; border: 3px solid white; box-shadow: 0 10px 20px rgba(0,0,0,0.02);">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Alumni" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3 style="color: #0f172a; font-size: 20px; font-weight: 600; margin-bottom: 5px;">Zara Ahmed</h3>
+                    <p style="color: #475569; font-size: 14px; font-weight: 500;">Founder @StartupX</p>
+                    <p style="color: #94a3b8; font-size: 13px; margin: 10px 0;">Business '15</p>
+                    <div style="display: flex; justify-content: center; gap: 12px; margin-top: 15px;">
+                        <span style="color: #64748b; font-size: 18px;">in</span>
+                        <span style="color: #64748b; font-size: 18px;">f</span>
+                        <span style="color: #64748b; font-size: 18px;">tw</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section with Images -->
+    <section id="gallery" style="padding: 80px 20px; background: #f8fafc;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 50px;">
+                <span style="background: #e2e8f0; color: #334155; padding: 6px 14px; border-radius: 50px; font-size: 13px; font-weight: 600;">MEMORIES</span>
+                <h2 style="font-size: 40px; font-weight: 700; color: #0f172a; margin: 15px 0;">Campus Through The Years</h2>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;">
+                <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+                    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Campus" style="width: 100%; height: 280px; object-fit: cover; display: block;">
+                    <div style="padding: 16px; background: white;">
+                        <p style="color: #0f172a; font-weight: 600;">Main Campus, 2023</p>
+                    </div>
+                </div>
+                <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+                    <img src="./images/Auditorium.jpg" alt="Graduation" style="width: 100%; height: 280px; object-fit: cover; display: block;">
+                    <div style="padding: 16px; background: white;">
+                        <p style="color: #0f172a; font-weight: 600;">Graduation Day, 2022</p>
+                    </div>
+                </div>
+                <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Alumni Meet" style="width: 100%; height: 280px; object-fit: cover; display: block;">
+                    <div style="padding: 16px; background: white;">
+                        <p style="color: #0f172a; font-weight: 600;">Alumni Reunion, 2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section with Video -->
+    <section id="events" style="padding: 80px 20px; background: white;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+                <!-- Video Column -->
+                <div>
+                    <div style="border-radius: 20px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.05);">
+                        <video controls style="width: 100%; display: block;">
+                            <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+                
+                <!-- Events List Column -->
+                <div>
+                    <span style="background: #f1f5f9; color: #334155; padding: 6px 14px; border-radius: 50px; font-size: 13px; font-weight: 600;">UPCOMING EVENTS</span>
+                    <h2 style="font-size: 40px; font-weight: 700; color: #0f172a; margin: 20px 0;">Stay Connected</h2>
+                    
+                    <!-- Events List -->
+                    <div style="margin-top: 30px;">
+                        <div style="display: flex; gap: 20px; padding: 20px 0; border-bottom: 1px solid #e2e8f0;">
+                            <div style="min-width: 60px;">
+                                <span style="font-size: 24px; font-weight: 700; color: #0f172a;">15</span>
+                                <span style="display: block; color: #64748b;">MAR</span>
+                            </div>
+                            <div>
+                                <h4 style="color: #0f172a; font-size: 18px; margin-bottom: 5px;">Silicon Valley Meetup</h4>
+                                <p style="color: #64748b; font-size: 14px;">📍 San Francisco • 6:00 PM PST</p>
+                            </div>
+                        </div>
+                        
+                        <div style="display: flex; gap: 20px; padding: 20px 0; border-bottom: 1px solid #e2e8f0;">
+                            <div style="min-width: 60px;">
+                                <span style="font-size: 24px; font-weight: 700; color: #0f172a;">22</span>
+                                <span style="display: block; color: #64748b;">MAR</span>
+                            </div>
+                            <div>
+                                <h4 style="color: #0f172a; font-size: 18px; margin-bottom: 5px;">Virtual Career Fair</h4>
+                                <p style="color: #64748b; font-size: 14px;">📍 Online • 2:00 PM PKT</p>
+                            </div>
+                        </div>
+                        
+                        <div style="display: flex; gap: 20px; padding: 20px 0;">
+                            <div style="min-width: 60px;">
+                                <span style="font-size: 24px; font-weight: 700; color: #0f172a;">05</span>
+                                <span style="display: block; color: #64748b;">APR</span>
+                            </div>
+                            <div>
+                                <h4 style="color: #0f172a; font-size: 18px; margin-bottom: 5px;">Annual Alumni Dinner</h4>
+                                <p style="color: #64748b; font-size: 14px;">📍 Taxila Campus • 7:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#" style="display: inline-block; margin-top: 30px; color: #0f172a; text-decoration: none; font-weight: 600; border-bottom: 2px solid #cbd5e1; padding-bottom: 4px;">View All Events →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Section -->
+    <section style="background: #0f172a; padding: 80px 20px; color: white;">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h2 style="font-size: 40px; font-weight: 700; margin-bottom: 20px;">Join the HITEC Alumni Network</h2>
+            <p style="color: #94a3b8; font-size: 18px; margin-bottom: 30px;">Connect with fellow graduates, access exclusive opportunities, and give back to your alma mater.</p>
+            
+            <!-- Form with inline styles -->
+            <div style="display: flex; gap: 12px; max-width: 500px; margin: 0 auto;">
+                <input type="email" placeholder="Enter your email" style="flex: 1; padding: 16px 20px; border: 1px solid #334155; border-radius: 50px; background: rgba(255,255,255,0.05); color: white; font-size: 16px;">
+                <button style="background: white; color: #0f172a; padding: 16px 32px; border: none; border-radius: 50px; font-weight: 600; cursor: pointer;">Subscribe</button>
+            </div>
+            
+            <p style="color: #475569; font-size: 13px; margin-top: 20px;">By subscribing, you agree to our Privacy Policy</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: #0a0f1a; color: #94a3b8; padding: 60px 20px 30px;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; margin-bottom: 40px;">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;">
+                        <div style="width: 40px; height: 40px; background: #1e293b; border-radius: 10px;"></div>
+                        <span style="color: white; font-weight: 600; font-size: 18px;">HITEC Alumni</span>
+                    </div>
+                    <p style="color: #64748b; line-height: 1.8;">Building a lifelong community of excellence, leadership, and service since 1992.</p>
+                </div>
+                
+                <div>
+                    <h4 style="color: white; margin-bottom: 20px;">Quick Links</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">About Us</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">Membership</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">Events</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">News</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 style="color: white; margin-bottom: 20px;">Resources</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">Career Center</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">Mentorship</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">Scholarships</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 style="color: white; margin-bottom: 20px;">Connect</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">LinkedIn</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">Facebook</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">Twitter</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#" style="color: #94a3b8; text-decoration: none;">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div style="text-align: center; padding-top: 30px; border-top: 1px solid #1e293b;">
+                <p style="color: #475569; font-size: 14px;">© 2024 HITEC Alumni Association. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Animation Keyframes -->
+    <style>
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0) translateX(-50%);}
+            40% {transform: translateY(-20px) translateX(-50%);}
+            60% {transform: translateY(-10px) translateX(-50%);}
+        }
+    </style>
+</body>
+</html>
